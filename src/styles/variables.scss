@@ -1,0 +1,37 @@
+// 品牌设计变量 — 极简黑灰白风格，与小程序保持一致
+$color-primary: #212529;
+$color-primary-light: #495057;
+$color-text: #212529;
+$color-text-secondary: #495057;
+$color-text-muted: #868e96;
+$color-text-light: #adb5bd;
+$color-bg: #f8f9fa;
+$color-bg-light: #f1f3f5;
+$color-white: #ffffff;
+$color-border: #f1f3f5;
+$color-mask: rgba(0, 0, 0, 0.6);
+
+// 渐变按钮
+$gradient-btn: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+
+// 圆角
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-xl: 24px;
+$radius-full: 999px;
+
+// 阴影
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+$shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+$shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.08);
+$shadow-btn: 0 4px 20px rgba(0, 0, 0, 0.25);
+
+// 字体
+$font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+
+// 内容区最大宽度
+$content-width: 1200px;
+
+// 过渡
+$transition: all 0.3s ease;

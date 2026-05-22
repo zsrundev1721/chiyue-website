@@ -1,0 +1,184 @@
+@use './variables.scss' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $font-family;
+  color: $color-text;
+  background: $color-bg;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+// 通用容器
+.container {
+  max-width: $content-width;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+// 通用区块标题
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+
+  .section-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: $color-text;
+    letter-spacing: -0.5px;
+  }
+
+  .section-more {
+    font-size: 14px;
+    color: $color-text-muted;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+}
+
+// 通用卡片
+.card {
+  background: $color-white;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  box-shadow: $shadow-sm;
+  transition: $transition;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $shadow-lg;
+  }
+}
+
+// 主按钮
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 36px;
+  background: $gradient-btn;
+  color: $color-white;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: $radius-full;
+  letter-spacing: 1px;
+  box-shadow: $shadow-btn;
+  transition: $transition;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+  }
+}
+
+// 次按钮
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 36px;
+  border: 2px solid $color-primary;
+  color: $color-primary;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: $radius-full;
+  letter-spacing: 1px;
+  transition: $transition;
+  background: transparent;
+
+  &:hover {
+    background: $color-primary;
+    color: $color-white;
+  }
+}
+
+// 标签
+.tag {
+  display: inline-block;
+  padding: 4px 14px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 12px;
+  border-radius: $radius-full;
+  font-weight: 500;
+}
+
+// 空状态
+.empty-state {
+  padding: 120px 0;
+  text-align: center;
+
+  .empty-icon {
+    font-size: 48px;
+    opacity: 0.3;
+    margin-bottom: 16px;
+  }
+
+  .empty-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: $color-text-secondary;
+    margin-bottom: 8px;
+  }
+
+  .empty-subtext {
+    font-size: 14px;
+    color: $color-text-muted;
+  }
+}
+
+// 页面过渡
+.page-fade-enter-active,
+.page-fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.page-fade-enter-from,
+.page-fade-leave-to {
+  opacity: 0;
+}
